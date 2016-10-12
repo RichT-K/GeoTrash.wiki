@@ -9,7 +9,7 @@ require TextParser
 "Trash from Big Jim's fast food."  
 "Someone dumped their ashtray of cigarette butts all over the place."
 
-require PhotoCapture
+require PhotoCapture  
 "Just look at the photo! Need I say more?"
 
 require UserAccount  
